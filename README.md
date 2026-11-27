@@ -1,4 +1,19 @@
+<div align="center">
+
 # Educative AI Content Studio
+
+### Multi-stage AI pipelines for blogs, newsletters, course lessons and mobile courses
+
+![Next.js](https://img.shields.io/badge/Next.js-14-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-2.5-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-Research-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+</div>
+
+---
+
+## Overview
 
 An internal Next.js tool for generating persona-driven blogs, newsletters, course lessons, and mobile courses via multi-stage AI pipelines. Features real-time streaming, parallel image generation, and direct publishing to Educative CMS.
 
@@ -51,3 +66,15 @@ OPENAI_SEARCH_MODEL=gpt-4o-search-preview
 | Pipeline Graph | `/graph` | Visual DAG of every pipeline stage |
 | Personas | `/personas` | Manage author voice personas |
 | Prompts | `/prompts` | Edit prompt templates for every pipeline stage |
+
+---
+
+<div align="center">
+
+**Built by [Mian Basam Ahmad](https://github.com/Mian-Basam)** · Software Engineer & Tech Lead
+
+[![Blog](https://img.shields.io/badge/Blog-mian--basam.github.io-222222?style=flat-square&logo=githubpages&logoColor=white)](https://mian-basam.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mian-basam-ahmad-68b997147/) [![GitHub](https://img.shields.io/badge/GitHub-Mian--Basam-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Mian-Basam)
+
+<sub>If this project helped you, consider giving it a ⭐</sub>
+
+</div>
